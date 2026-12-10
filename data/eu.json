@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:34:58Z",
+  "updated_at": "2026-12-10T03:11:59Z",
   "source": "European Commission, Weekly Oil Bulletin (DG ENER)",
   "unit": "EUR/L",
   "note": "National average consumer prices including all taxes, as reported by each member state.",
@@ -11,10 +11,10 @@
       "lat": 47.6,
       "lon": 14.1,
       "gasoline": {
-        "value": 1.531
+        "value": 1.649
       },
       "diesel": {
-        "value": 1.901
+        "value": 1.991
       }
     },
     {
@@ -24,10 +24,10 @@
       "lat": 50.6,
       "lon": 4.6,
       "gasoline": {
-        "value": 1.681
+        "value": 1.699
       },
       "diesel": {
-        "value": 2.148
+        "value": 2.121
       }
     },
     {
@@ -37,10 +37,10 @@
       "lat": 42.7,
       "lon": 25.3,
       "gasoline": {
-        "value": 1.589
+        "value": 1.427
       },
       "diesel": {
-        "value": 1.815
+        "value": 1.758
       }
     },
     {
@@ -50,10 +50,10 @@
       "lat": 45.3,
       "lon": 16.4,
       "gasoline": {
-        "value": 1.585
+        "value": 1.573
       },
       "diesel": {
-        "value": 1.915
+        "value": 1.839
       }
     },
     {
@@ -63,10 +63,10 @@
       "lat": 35.1,
       "lon": 33.3,
       "gasoline": {
-        "value": 1.552
+        "value": 1.504
       },
       "diesel": {
-        "value": 1.94
+        "value": 1.91
       }
     },
     {
@@ -76,10 +76,10 @@
       "lat": 49.8,
       "lon": 15.4,
       "gasoline": {
-        "value": 1.523
+        "value": 1.542
       },
       "diesel": {
-        "value": 1.71
+        "value": 1.713
       }
     },
     {
@@ -89,10 +89,10 @@
       "lat": 56.1,
       "lon": 9.6,
       "gasoline": {
-        "value": 2.324
+        "value": 2.057
       },
       "diesel": {
-        "value": 2.301
+        "value": 1.967
       }
     },
     {
@@ -102,10 +102,10 @@
       "lat": 58.7,
       "lon": 25.5,
       "gasoline": {
-        "value": 1.645
+        "value": 1.682
       },
       "diesel": {
-        "value": 1.946
+        "value": 1.955
       }
     },
     {
@@ -115,10 +115,10 @@
       "lat": 63.9,
       "lon": 26.9,
       "gasoline": {
-        "value": 1.967
+        "value": 2.061
       },
       "diesel": {
-        "value": 2.351
+        "value": 2.472
       }
     },
     {
@@ -128,10 +128,10 @@
       "lat": 46.7,
       "lon": 2.5,
       "gasoline": {
-        "value": 1.959
+        "value": 1.96
       },
       "diesel": {
-        "value": 2.019
+        "value": 2.01
       }
     },
     {
@@ -141,10 +141,10 @@
       "lat": 51.1,
       "lon": 10.3,
       "gasoline": {
-        "value": 1.927
+        "value": 1.933
       },
       "diesel": {
-        "value": 2.105
+        "value": 2.101
       }
     },
     {
@@ -154,10 +154,10 @@
       "lat": 39.5,
       "lon": 22.9,
       "gasoline": {
-        "value": 1.885
+        "value": 1.881
       },
       "diesel": {
-        "value": 1.927
+        "value": 1.909
       }
     },
     {
@@ -167,10 +167,10 @@
       "lat": 47.1,
       "lon": 19.5,
       "gasoline": {
-        "value": 1.544
+        "value": 1.567
       },
       "diesel": {
-        "value": 1.85
+        "value": 1.847
       }
     },
     {
@@ -180,10 +180,10 @@
       "lat": 53.2,
       "lon": -8.0,
       "gasoline": {
-        "value": 1.827
+        "value": 1.772
       },
       "diesel": {
-        "value": 2.014
+        "value": 1.961
       }
     },
     {
@@ -193,10 +193,10 @@
       "lat": 42.8,
       "lon": 12.6,
       "gasoline": {
-        "value": 1.928
+        "value": 1.895
       },
       "diesel": {
-        "value": 2.19
+        "value": 2.171
       }
     },
     {
@@ -206,10 +206,10 @@
       "lat": 56.9,
       "lon": 24.9,
       "gasoline": {
-        "value": 1.673
+        "value": 1.685
       },
       "diesel": {
-        "value": 1.893
+        "value": 1.896
       }
     },
     {
@@ -219,10 +219,10 @@
       "lat": 55.3,
       "lon": 23.9,
       "gasoline": {
-        "value": 1.684
+        "value": 1.651
       },
       "diesel": {
-        "value": 2.131
+        "value": 2.098
       }
     },
     {
@@ -232,10 +232,10 @@
       "lat": 49.8,
       "lon": 6.1,
       "gasoline": {
-        "value": 1.559
+        "value": 1.604
       },
       "diesel": {
-        "value": 1.871
+        "value": 1.831
       }
     },
     {
@@ -258,10 +258,10 @@
       "lat": 52.3,
       "lon": 5.6,
       "gasoline": {
-        "value": 2.104
+        "value": 2.138
       },
       "diesel": {
-        "value": 2.196
+        "value": 2.15
       }
     },
     {
@@ -271,10 +271,10 @@
       "lat": 52.0,
       "lon": 19.5,
       "gasoline": {
-        "value": 1.276
+        "value": 1.328
       },
       "diesel": {
-        "value": 1.566
+        "value": 1.594
       }
     },
     {
@@ -284,10 +284,10 @@
       "lat": 39.6,
       "lon": -8.2,
       "gasoline": {
-        "value": 1.823
+        "value": 1.843
       },
       "diesel": {
-        "value": 1.986
+        "value": 1.98
       }
     },
     {
@@ -297,10 +297,10 @@
       "lat": 45.9,
       "lon": 24.9,
       "gasoline": {
-        "value": 1.674
+        "value": 1.672
       },
       "diesel": {
-        "value": 1.927
+        "value": 1.912
       }
     },
     {
@@ -310,10 +310,10 @@
       "lat": 48.7,
       "lon": 19.5,
       "gasoline": {
-        "value": 1.535
+        "value": 1.533
       },
       "diesel": {
-        "value": 1.803
+        "value": 1.802
       }
     },
     {
@@ -323,10 +323,10 @@
       "lat": 46.1,
       "lon": 14.9,
       "gasoline": {
-        "value": 1.435
+        "value": 1.409
       },
       "diesel": {
-        "value": 1.777
+        "value": 1.709
       }
     },
     {
@@ -336,10 +336,10 @@
       "lat": 40.3,
       "lon": -3.7,
       "gasoline": {
-        "value": 1.497
+        "value": 1.463
       },
       "diesel": {
-        "value": 1.731
+        "value": 1.695
       }
     },
     {
@@ -349,10 +349,10 @@
       "lat": 62.2,
       "lon": 15.6,
       "gasoline": {
-        "value": 1.324
+        "value": 1.624
       },
       "diesel": {
-        "value": 1.785
+        "value": 2.043
       }
     }
   ]
