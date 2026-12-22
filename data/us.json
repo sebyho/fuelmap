@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:11:19Z",
+  "updated_at": "2026-12-22T23:12:38Z",
   "source": "U.S. Energy Information Administration (EIA), weekly Gasoline and Diesel Fuel Update",
   "unit": "USD/gal",
   "note": "EIA's free weekly survey only covers the national average, 5 PADD regions, and 9 individual states (CA, CO, FL, MA, MN, NY, OH, TX, WA for gasoline; CA additionally for diesel). Other states are not shown individually rather than guessed at.",
@@ -11,12 +11,12 @@
       "lat": 39.5,
       "lon": -98.35,
       "gasoline": {
-        "value": 3.393,
-        "date": "2026-12-14"
+        "value": 3.324,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 5.015,
-        "date": "2026-12-14"
+        "value": 4.786,
+        "date": "2026-12-21"
       }
     },
     {
@@ -26,12 +26,12 @@
       "lat": 39.5,
       "lon": -77.0,
       "gasoline": {
-        "value": 3.346,
-        "date": "2026-12-14"
+        "value": 3.281,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 5.155,
-        "date": "2026-12-14"
+        "value": 4.955,
+        "date": "2026-12-21"
       }
     },
     {
@@ -41,12 +41,12 @@
       "lat": 41.0,
       "lon": -93.0,
       "gasoline": {
-        "value": 3.13,
-        "date": "2026-12-14"
+        "value": 3.028,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 4.828,
-        "date": "2026-12-14"
+        "value": 4.603,
+        "date": "2026-12-21"
       }
     },
     {
@@ -56,12 +56,12 @@
       "lat": 30.5,
       "lon": -92.0,
       "gasoline": {
-        "value": 2.944,
-        "date": "2026-12-14"
+        "value": 2.92,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 4.713,
-        "date": "2026-12-14"
+        "value": 4.438,
+        "date": "2026-12-21"
       }
     },
     {
@@ -71,12 +71,12 @@
       "lat": 43.5,
       "lon": -108.0,
       "gasoline": {
-        "value": 3.098,
-        "date": "2026-12-14"
+        "value": 2.975,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 4.892,
-        "date": "2026-12-14"
+        "value": 4.695,
+        "date": "2026-12-21"
       }
     },
     {
@@ -86,12 +86,12 @@
       "lat": 40.0,
       "lon": -120.0,
       "gasoline": {
-        "value": 4.511,
-        "date": "2026-12-14"
+        "value": 4.439,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 5.894,
-        "date": "2026-12-14"
+        "value": 5.68,
+        "date": "2026-12-21"
       }
     },
     {
@@ -102,12 +102,12 @@
       "lat": 36.8,
       "lon": -119.4,
       "gasoline": {
-        "value": 5.051,
-        "date": "2026-12-14"
+        "value": 4.988,
+        "date": "2026-12-21"
       },
       "diesel": {
-        "value": 6.522,
-        "date": "2026-12-14"
+        "value": 6.293,
+        "date": "2026-12-21"
       }
     },
     {
@@ -118,8 +118,8 @@
       "lat": 39.0,
       "lon": -105.5,
       "gasoline": {
-        "value": 2.988,
-        "date": "2026-12-14"
+        "value": 2.861,
+        "date": "2026-12-21"
       }
     },
     {
@@ -130,8 +130,8 @@
       "lat": 27.8,
       "lon": -81.7,
       "gasoline": {
-        "value": 3.261,
-        "date": "2026-12-14"
+        "value": 3.227,
+        "date": "2026-12-21"
       }
     },
     {
@@ -142,8 +142,8 @@
       "lat": 42.3,
       "lon": -71.5,
       "gasoline": {
-        "value": 3.354,
-        "date": "2026-12-14"
+        "value": 3.269,
+        "date": "2026-12-21"
       }
     },
     {
@@ -154,8 +154,8 @@
       "lat": 46.0,
       "lon": -94.6,
       "gasoline": {
-        "value": 3.076,
-        "date": "2026-12-14"
+        "value": 2.978,
+        "date": "2026-12-21"
       }
     },
     {
@@ -166,8 +166,8 @@
       "lat": 43.0,
       "lon": -75.5,
       "gasoline": {
-        "value": 3.601,
-        "date": "2026-12-14"
+        "value": 3.521,
+        "date": "2026-12-21"
       }
     },
     {
@@ -178,8 +178,8 @@
       "lat": 40.4,
       "lon": -82.9,
       "gasoline": {
-        "value": 2.831,
-        "date": "2026-12-14"
+        "value": 2.622,
+        "date": "2026-12-21"
       }
     },
     {
@@ -190,8 +190,8 @@
       "lat": 31.5,
       "lon": -99.3,
       "gasoline": {
-        "value": 2.886,
-        "date": "2026-12-14"
+        "value": 2.887,
+        "date": "2026-12-21"
       }
     },
     {
@@ -202,8 +202,8 @@
       "lat": 47.4,
       "lon": -120.5,
       "gasoline": {
-        "value": 4.136,
-        "date": "2026-12-14"
+        "value": 4.06,
+        "date": "2026-12-21"
       }
     }
   ]
