@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-29T07:17:10Z",
+  "updated_at": "2026-12-31T19:57:04Z",
   "series": {
     "wti": {
       "name": "WTI Crude (Cushing)",
       "unit": "USD/bbl",
-      "latest": 86.64,
-      "previous": 84.47,
-      "date": "2026-12-22"
+      "latest": 80.9,
+      "previous": 82.42,
+      "date": "2026-12-29"
     },
     "brent": {
       "name": "Brent Crude",
       "unit": "USD/bbl",
-      "latest": 93.05,
-      "previous": 92.01,
-      "date": "2026-12-22"
+      "latest": 88.09,
+      "previous": 90.11,
+      "date": "2026-12-29"
     }
   }
 }
